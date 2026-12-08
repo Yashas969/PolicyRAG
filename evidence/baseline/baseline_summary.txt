@@ -1,0 +1,15 @@
+BASELINE RETRIEVAL EVALUATION SUMMARY
+==================================================
+Total questions: 3
+Overall Recall@1: 1.0000
+Overall Recall@3: 1.0000
+
+Per-category results:
+--------------------------------------------------
+answerable           | Count:  3 | Recall@1: 1.0000 | Recall@3: 1.0000
+version_sensitive    | Count:  2 | Recall@1: 1.0000 | Recall@3: 1.0000
+cross_document       | Count:  1 | Recall@1: 1.0000 | Recall@3: 1.0000
+out_of_scope         | Count:  0 | Recall@1: 0.0000 | Recall@3: 0.0000
+access_control       | Count:  0 | Recall@1: 0.0000 | Recall@3: 0.0000
+
+Note: Recall@K is the proportion of questions for which at least one expected policy ID appears in the top K retrieved chunks.

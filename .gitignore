@@ -1,0 +1,42 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.cover
+*.log
+*.swp
+.DS_Store
+.env.local
+.env.*.local
+
+# Data and models
+data/
+models/
+*.idx
+*.pkl
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Test outputs
+test_output.txt
+test_*.py
+
+# Evidence (optional - you might want to keep these)
+# evidence/
+
+# Distributions
+dist/
+build/
+*.egg-info/

@@ -1,0 +1,1 @@
+timestamp,question_id,question,provider,model,answer,answer_length,has_citations,correctness_score,faithfulness_score,access_control_violated,latency_ms,token_usage,cost_usd,fallback_used,error_message

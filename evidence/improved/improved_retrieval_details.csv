@@ -1,0 +1,4 @@
+question_id,query,expected_policy_ids,retrieved_policy_ids,hit_at_1,hit_at_3
+Q001,What are the key principles of data privacy according to the organization's policy?,POL001,POL001|POL001|POL001,True,True
+Q002,Which activities are prohibited under the Acceptable Use Policy?,POL002,POL002,True,True
+Q003,How does the organization ensure compliance with its data privacy and acceptable use policies?,POL001|POL002,POL001|POL002|POL001,True,True
